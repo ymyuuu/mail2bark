@@ -98,6 +98,7 @@ def push(code, service):
     result = post(os.environ['BARK_API'], '/push', {
         'device_key': os.environ['BARK_KEY'], 'title': service,
         'body': f'验证码：{code}', 'copy': code, 'autoCopy': '1',
+        'group': 'mail2bark',
     }, {})
     if result.get('code') != 200:
         raise ValueError('Bark 推送失败')
