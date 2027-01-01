@@ -4,21 +4,21 @@ from http_client import post
 
 
 ICON_BY_SERVICE = {
-    'chatgpt': 'https://api.iconify.design/simple-icons/openai.svg',
-    'openai': 'https://api.iconify.design/simple-icons/openai.svg',
-    'github': 'https://api.iconify.design/simple-icons/github.svg',
-    'google': 'https://api.iconify.design/simple-icons/google.svg',
-    'gmail': 'https://api.iconify.design/simple-icons/gmail.svg',
-    'microsoft': 'https://api.iconify.design/simple-icons/microsoft.svg',
-    'outlook': 'https://api.iconify.design/simple-icons/microsoftoutlook.svg',
-    'discord': 'https://api.iconify.design/simple-icons/discord.svg',
-    'telegram': 'https://api.iconify.design/simple-icons/telegram.svg',
-    'twitter': 'https://api.iconify.design/simple-icons/x.svg',
-    'x': 'https://api.iconify.design/simple-icons/x.svg',
-    'apple': 'https://api.iconify.design/simple-icons/apple.svg',
-    'amazon': 'https://api.iconify.design/simple-icons/amazon.svg',
-    '阿里云': 'https://api.iconify.design/simple-icons/alibabacloud.svg',
-    '腾讯': 'https://api.iconify.design/simple-icons/tencentqq.svg',
+    'chatgpt': 'https://icon.horse/icon/openai.com/256',
+    'openai': 'https://icon.horse/icon/openai.com/256',
+    'github': 'https://icon.horse/icon/github.com/256',
+    'google': 'https://icon.horse/icon/google.com/256',
+    'gmail': 'https://icon.horse/icon/gmail.com/256',
+    'microsoft': 'https://icon.horse/icon/microsoft.com/256',
+    'outlook': 'https://icon.horse/icon/outlook.com/256',
+    'discord': 'https://icon.horse/icon/discord.com/256',
+    'telegram': 'https://icon.horse/icon/telegram.org/256',
+    'twitter': 'https://icon.horse/icon/x.com/256',
+    'x': 'https://icon.horse/icon/x.com/256',
+    'apple': 'https://icon.horse/icon/apple.com/256',
+    'amazon': 'https://icon.horse/icon/amazon.com/256',
+    '阿里云': 'https://icon.horse/icon/alibabacloud.com/256',
+    '腾讯': 'https://icon.horse/icon/qq.com/256',
 }
 
 
