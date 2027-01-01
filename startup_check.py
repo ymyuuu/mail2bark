@@ -14,7 +14,6 @@ def check_llm(settings):
             {'role': 'system', 'content': PROMPT},
             {'role': 'user', 'content': '启动自检。请返回 {"index":0,"service":"自检"}。'},
         ],
-        'temperature': 0,
     }, {'Authorization': 'Bearer ' + settings['llm_key']})
     content = response['choices'][0]['message']['content'].strip()
     if not content:

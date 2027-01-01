@@ -20,7 +20,7 @@ def main():
         check_llm(settings)
         log_llm_ready()
     except Exception as error:
-        raise SystemExit(f'大模型 API 检查失败：{type(error).__name__}，请检查 LLM_API、LLM_KEY、LLM_MODEL') from error
+        raise SystemExit(f'大模型 API 检查失败：{error}') from error
     while True:
         try:
             with imaplib.IMAP4_SSL('imap.qq.com', 993,
