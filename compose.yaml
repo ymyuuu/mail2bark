@@ -1,0 +1,16 @@
+services:
+  mail2bark:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - progress:/state
+    logging:
+      options:
+        max-size: 2m
+        max-file: '3'
+volumes:
+  progress:
