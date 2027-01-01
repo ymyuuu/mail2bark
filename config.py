@@ -2,10 +2,22 @@
 
 import os
 from pathlib import Path
+import tempfile
 
 
 # Docker 卷中的处理进度文件，避免容器重启后重复处理全部邮件。
 STATE_FILE = Path('/state/progress.json')
+
+
+def check_state_path():
+    state_dir = STATE_FILE.parent
+    if not state_dir.is_dir():
+        raise SystemExit(f'状态目录不存在或未挂载：{state_dir}')
+    try:
+        with tempfile.NamedTemporaryFile(dir=state_dir, prefix='.write-check-', delete=True):
+            pass
+    except OSError as error:
+        raise SystemExit(f'状态目录不可写：{state_dir}，请将宿主机目录属主设为 UID 10001（{error.strerror}）') from error
 
 
 def load():
@@ -19,6 +31,7 @@ def load():
     for name in ('BARK_API', 'LLM_API'):
         if not os.environ[name].startswith('https://'):
             raise SystemExit(f'{name} 必须使用 HTTPS')
+    check_state_path()
     # 轮询间隔即使配置得更小，也至少保留 5 秒，避免异常高频请求。
     return {
         'qq_email': os.environ['QQ_EMAIL'],
