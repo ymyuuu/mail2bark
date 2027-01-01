@@ -1,3 +1,5 @@
+"""mail2bark 服务启动入口。"""
+
 import imaplib
 import logging
 import ssl
@@ -9,6 +11,7 @@ from state_store import StateStore
 
 
 def main():
+    """加载配置，登录 QQ 邮箱，并在断线后自动重连。"""
     logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(message)s')
     settings = load()
     while True:
