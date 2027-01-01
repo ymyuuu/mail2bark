@@ -42,7 +42,4 @@ def load():
         'llm_key': os.environ['LLM_KEY'],
         'llm_model': os.environ['LLM_MODEL'],
         'poll_seconds': max(5, int(os.getenv('POLL_SECONDS', '5'))),
-        'bark_default_icon': os.getenv(
-            'BARK_DEFAULT_ICON', 'https://cdn.simpleicons.org/maildotru'
-        ),
     }

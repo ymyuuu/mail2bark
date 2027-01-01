@@ -27,12 +27,12 @@ def icon_for(service, settings):
     for name, icon in ICON_BY_SERVICE.items():
         if name in normalized:
             return icon
-    return settings['bark_default_icon']
+    return None
 
 
 def push(code, service, settings):
     """发送验证码通知，并让 Bark 自动复制纯验证码。"""
-    result = post(settings['bark_api'], '/push', {
+    payload = {
         # 正文包含提示文字，但 copy 字段只包含验证码本身。
         'device_key': settings['bark_key'],
         'title': service,
@@ -40,7 +40,10 @@ def push(code, service, settings):
         'copy': code,
         'autoCopy': '1',
         'group': 'mail2bark',
-        'icon': icon_for(service, settings),
-    })
+    }
+    icon = icon_for(service, settings)
+    if icon:
+        payload['icon'] = icon
+    result = post(settings['bark_api'], '/push', payload)
     if result.get('code') != 200:
         raise ValueError('Bark 推送失败')
