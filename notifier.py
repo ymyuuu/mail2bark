@@ -4,21 +4,21 @@ from http_client import post
 
 
 ICON_BY_SERVICE = {
-    'chatgpt': 'https://api.iconify.design/simple-icons/openai',
-    'openai': 'https://api.iconify.design/simple-icons/openai',
-    'github': 'https://api.iconify.design/simple-icons/github',
-    'google': 'https://api.iconify.design/simple-icons/google',
-    'gmail': 'https://api.iconify.design/simple-icons/gmail',
-    'microsoft': 'https://api.iconify.design/simple-icons/microsoft',
-    'outlook': 'https://api.iconify.design/simple-icons/microsoftoutlook',
-    'discord': 'https://api.iconify.design/simple-icons/discord',
-    'telegram': 'https://api.iconify.design/simple-icons/telegram',
-    'twitter': 'https://api.iconify.design/simple-icons/x',
-    'x': 'https://api.iconify.design/simple-icons/x',
-    'apple': 'https://api.iconify.design/simple-icons/apple',
-    'amazon': 'https://api.iconify.design/simple-icons/amazon',
-    '阿里云': 'https://api.iconify.design/simple-icons/alibabacloud',
-    '腾讯': 'https://api.iconify.design/simple-icons/tencentqq',
+    'chatgpt': 'https://api.iconify.design/simple-icons/openai.svg',
+    'openai': 'https://api.iconify.design/simple-icons/openai.svg',
+    'github': 'https://api.iconify.design/simple-icons/github.svg',
+    'google': 'https://api.iconify.design/simple-icons/google.svg',
+    'gmail': 'https://api.iconify.design/simple-icons/gmail.svg',
+    'microsoft': 'https://api.iconify.design/simple-icons/microsoft.svg',
+    'outlook': 'https://api.iconify.design/simple-icons/microsoftoutlook.svg',
+    'discord': 'https://api.iconify.design/simple-icons/discord.svg',
+    'telegram': 'https://api.iconify.design/simple-icons/telegram.svg',
+    'twitter': 'https://api.iconify.design/simple-icons/x.svg',
+    'x': 'https://api.iconify.design/simple-icons/x.svg',
+    'apple': 'https://api.iconify.design/simple-icons/apple.svg',
+    'amazon': 'https://api.iconify.design/simple-icons/amazon.svg',
+    '阿里云': 'https://api.iconify.design/simple-icons/alibabacloud.svg',
+    '腾讯': 'https://api.iconify.design/simple-icons/tencentqq.svg',
 }
 
 
