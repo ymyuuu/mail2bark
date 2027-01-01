@@ -4,7 +4,7 @@ from http_client import post
 
 
 ICON_BY_SERVICE = {
-    'chatgpt': 'https://icon.horse/icon/openai.com/256',
+    'chatgpt': 'https://icon.horse/icon/chatgpt.com/256',
     'openai': 'https://icon.horse/icon/openai.com/256',
     'github': 'https://icon.horse/icon/github.com/256',
     'google': 'https://icon.horse/icon/google.com/256',
