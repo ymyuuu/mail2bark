@@ -1,5 +1,16 @@
 # mail2bark
 
+## 项目结构
+
+- `main.py`：启动入口、QQ IMAP 登录和断线重连
+- `config.py`：环境变量读取与校验
+- `imap_monitor.py`：IMAP IDLE、邮件 UID 和重试流程
+- `mail_parser.py`：邮件正文解析与 HTML 转文本
+- `classifier.py`：验证码候选提取和大模型判断
+- `notifier.py`：Bark 分类、标题、正文和自动复制推送
+- `http_client.py`：统一 HTTPS JSON 请求
+- `state_store.py`：处理进度持久化
+
 仅用于自己的邮箱和设备。无需开放端口。先在 QQ 邮箱网页版设置中开启 IMAP 服务并生成授权码。
 
 在 `/app/mail2bark` 编辑 `.env`（缺失时用 `install -m 600 .env.example .env` 创建）：
