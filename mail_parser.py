@@ -49,4 +49,8 @@ def to_text(raw):
             parser.feed(body)
             body = ''.join(parser.parts)
     # 压缩空白并限制长度，控制模型成本和外发数据量。
-    return f"主题：{str(message.get('Subject', ''))[:400]}\n正文：{' '.join(body.split())[:4000]}"
+    return (
+        f"发件人：{str(message.get('From', ''))[:400]}\n"
+        f"主题：{str(message.get('Subject', ''))[:400]}\n"
+        f"正文：{' '.join(body.split())[:4000]}"
+    )

@@ -12,7 +12,7 @@ def check_llm(settings):
         'model': settings['llm_model'],
         'messages': [
             {'role': 'system', 'content': PROMPT},
-            {'role': 'user', 'content': '启动自检。请返回 {"index":0,"service":"自检"}。'},
+            {'role': 'user', 'content': '启动自检。请返回 {"is_verification_code":false,"code":"","service":"自检"}。'},
         ],
     }, {'Authorization': 'Bearer ' + settings['llm_key']})
     content = response['choices'][0]['message']['content'].strip()
