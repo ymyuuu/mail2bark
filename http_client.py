@@ -11,7 +11,10 @@ def post(base, suffix, payload, headers=None):
     if not url.endswith(suffix):
         url += suffix
     # 默认声明 JSON，调用方可额外传入鉴权等请求头。
-    request_headers = {'Content-Type': 'application/json'}
+    request_headers = {
+        'Content-Type': 'application/json',
+        'User-Agent': 'mail2bark/1.0',
+    }
     request_headers.update(headers or {})
     request = Request(url, json.dumps(payload).encode(), request_headers)
     # 限制单次请求等待时间，避免网络故障卡住整个邮件监听循环。
