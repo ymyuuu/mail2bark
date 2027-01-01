@@ -13,7 +13,7 @@
 | LLM_API | 兼容 Chat Completions 的 HTTPS 基础地址，如 `https://example.com/v1`，自动补 `/chat/completions` |
 | LLM_KEY | 模型 API 密钥，不带 Bearer 前缀 |
 | LLM_MODEL | 服务商提供的模型 ID，需能按提示输出 JSON |
-| POLL_SECONDS | IDLE 不可用时的兜底轮询间隔，默认 15 秒，最少 5 秒 |
+| POLL_SECONDS | IDLE 不可用时的兜底轮询间隔，默认 5 秒，最少 5 秒 |
 
 密钥有 `$` 等特殊字符时用单引号包裹。不要分享 `.env` 或完整的 `docker compose config` 输出。
 

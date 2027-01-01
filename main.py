@@ -200,7 +200,7 @@ def main():
     for name in ('BARK_API', 'LLM_API'):
         if not os.environ[name].startswith('https://'):
             raise SystemExit(f'{name} 必须使用 HTTPS')
-    interval = max(5, int(os.getenv('POLL_SECONDS', '15')))
+    interval = max(5, int(os.getenv('POLL_SECONDS', '5')))
     while True:
         try:
             with imaplib.IMAP4_SSL('imap.qq.com', 993, ssl_context=ssl.create_default_context(), timeout=30) as mailbox:
