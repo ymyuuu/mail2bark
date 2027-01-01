@@ -4,21 +4,21 @@ from http_client import post
 
 
 ICON_BY_SERVICE = {
-    'chatgpt': 'https://cdn.simpleicons.org/openai',
-    'openai': 'https://cdn.simpleicons.org/openai',
-    'github': 'https://cdn.simpleicons.org/github',
-    'google': 'https://cdn.simpleicons.org/google',
-    'gmail': 'https://cdn.simpleicons.org/gmail',
-    'microsoft': 'https://cdn.simpleicons.org/microsoft',
-    'outlook': 'https://cdn.simpleicons.org/microsoftoutlook',
-    'discord': 'https://cdn.simpleicons.org/discord',
-    'telegram': 'https://cdn.simpleicons.org/telegram',
-    'twitter': 'https://cdn.simpleicons.org/x',
-    'x': 'https://cdn.simpleicons.org/x',
-    'apple': 'https://cdn.simpleicons.org/apple',
-    'amazon': 'https://cdn.simpleicons.org/amazon',
-    '阿里云': 'https://cdn.simpleicons.org/alibabacloud',
-    '腾讯': 'https://cdn.simpleicons.org/tencentqq',
+    'chatgpt': 'https://api.iconify.design/simple-icons/openai',
+    'openai': 'https://api.iconify.design/simple-icons/openai',
+    'github': 'https://api.iconify.design/simple-icons/github',
+    'google': 'https://api.iconify.design/simple-icons/google',
+    'gmail': 'https://api.iconify.design/simple-icons/gmail',
+    'microsoft': 'https://api.iconify.design/simple-icons/microsoft',
+    'outlook': 'https://api.iconify.design/simple-icons/microsoftoutlook',
+    'discord': 'https://api.iconify.design/simple-icons/discord',
+    'telegram': 'https://api.iconify.design/simple-icons/telegram',
+    'twitter': 'https://api.iconify.design/simple-icons/x',
+    'x': 'https://api.iconify.design/simple-icons/x',
+    'apple': 'https://api.iconify.design/simple-icons/apple',
+    'amazon': 'https://api.iconify.design/simple-icons/amazon',
+    '阿里云': 'https://api.iconify.design/simple-icons/alibabacloud',
+    '腾讯': 'https://api.iconify.design/simple-icons/tencentqq',
 }
 
 
