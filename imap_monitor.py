@@ -9,6 +9,10 @@ from mail_parser import to_text
 from notifier import push
 
 
+# RFC 2177 建议在 29 分钟内主动重建 IDLE，避免服务器因空闲超时断开。
+IDLE_DURATION_SECONDS = 25 * 60
+
+
 def checked(response):
     """检查 IMAP 返回状态，并在失败时抛出统一异常。"""
     status, data = response
@@ -108,7 +112,8 @@ class MailMonitor:
             self.process_pending()
             self.state_store.save(self.state)
             try:
-                changed = idle_wait(self.mailbox, min(self.settings['poll_seconds'], 25 * 60))
+                # 正常情况下持续等待服务器通知，不使用兜底轮询间隔限制 IDLE。
+                changed = idle_wait(self.mailbox, IDLE_DURATION_SECONDS)
             except RuntimeError:
                 logging.warning('IMAP IDLE 不可用，改用 %d 秒轮询', self.settings['poll_seconds'])
                 import time
